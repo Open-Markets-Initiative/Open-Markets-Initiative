@@ -24,6 +24,14 @@ Kaitai Struct is a domain-specific language (DSL) that is designed with one part
 
 A one-to-many approach using an Interface Design Language (.ksy) and a source generation tool for several languages for arbitrary binary protocols.
 
+## Apache Daffodil
+
+https://daffodil.apache.org/ (2015)
+
+Open-source implementation of the Data Format Description Language to convert between fixed format data and XML, JSON, and other data structures.
+
+Reads a DFDL schema, XML Schema annotated with the physical layout of binary or text data (lengths, byte order, separators, terminators, escape schemes, text number and calendar patterns), and parses the data into an XML or JSON infoset and unparses it back.
+
 ## Other links
 
 https://github.com/dloss/binary-parsing

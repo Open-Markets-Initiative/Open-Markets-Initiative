@@ -282,16 +282,6 @@ The paper introduces FlowSifter, a systematic framework for online application p
 
 [FlowSifter_INFOCOM2012.pdf](FlowSifter_INFOCOM2012.pdf)
 
-## FormatFuzzer: Effective Fuzzing of Binary File Formats
-
-Rafael Dutra, Rahul Gopinath and Andreas Zeller. ACM Transactions on Software Engineering and Methodology; arXiv:2109.11277v3, 2023-09-27.
-
-https://arxiv.org/abs/2109.11277
-
-Fuzzing programs that take structured binary inputs is hard because they expect a very specific format, so the paper presents FormatFuzzer, which compiles 010 Editor binary templates into format-specific parsers, mutators and generators.
-
-[2109.11277v3.pdf](2109.11277v3.pdf)
-
 ## Marpa, A Practical General Parser: The Recognizer
 
 Jeffrey Kegler. arXiv:1910.08129v3, 2023-01-27.
@@ -381,4 +371,14 @@ https://www.sstic.org/media/SSTIC2014/SSTIC-actes/haka_software_defined_security
 The article proposes a framework for defining and applying security policies on network traffic, with a simple, efficient and expressive language to specify the protocol, its state machine and its security rules (translated from the French résumé). In French.
 
 [SSTIC2014-Article-haka_software_defined_security-denis_talbi_fariello_desse.pdf](SSTIC2014-Article-haka_software_defined_security-denis_talbi_fariello_desse.pdf)
+
+## Data Format Description Language (DFDL) v1.0 Specification
+
+Michael J Beckerle and Stephen M Hanson (OGF DFDL Working Group). Open Grid Forum GFD-R-P.240, February 2021, updated June 2023.
+
+https://ogf.org/documents/GFD.240.pdf
+
+This document provides a definition of a standard Data Format Description Language (DFDL).
+
+[GFD.240.pdf](GFD.240.pdf)
 
