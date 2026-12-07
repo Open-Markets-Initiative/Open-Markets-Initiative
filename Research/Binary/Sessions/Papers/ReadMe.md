@@ -22,16 +22,6 @@ MoldUDP64 is a networking protocol that allows efficient and scalable transmissi
 
 [moldudp64.pdf](moldudp64.pdf)
 
-## Simple Open Framing Header Technical Specification
-
-FIX Protocol Ltd.. Version 1.0 – Draft Standard – September 6, 2016.
-
-https://www.fixtrading.org/standards/sofh/
-
-FIX Simple Open Framing Header (SOF Header) permits message processors, such as network protocol analyzers and heterogeneous communication gateways, to determine an application message boundary and the encoding of a message without having to decode each message.
-
-[Simple Open Framing Header - Draft Standard v1.0.pdf](Simple%20Open%20Framing%20Header%20-%20Draft%20Standard%20v1.0.pdf)
-
 ## FIX Performance Session Layer Technical Specification
 
 FIX Protocol Ltd.. Version 1.1 – Draft Standard – April 18, 2019.

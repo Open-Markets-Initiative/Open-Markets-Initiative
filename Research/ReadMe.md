@@ -17,5 +17,5 @@ The session layers under binary protocols, which are per protocol rather than un
 
 Examples: SoupBinTCP, MoldUDP64, FIXP, Simple Open Framing Header.
 
-- [Papers](Binary/Sessions/Papers/ReadMe.md) (18)
+- [Papers](Binary/Sessions/Papers/ReadMe.md) (17)
 
