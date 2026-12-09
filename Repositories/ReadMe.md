@@ -50,6 +50,12 @@ Code-generated artifacts produced from the protocol specifications.
 | --- | --- |
 | [omi-python-classes][omi-python-classes] | Stable Python deserialization for common exchange protocols |
 
+### Verilog
+
+| Repository | Description |
+| --- | --- |
+| [omi-verilog-protocols][omi-verilog-protocols] | Source generated Verilog serial parsers for exchange protocols |
+
 ## Generated Definitions
 
 Domain specific language definitions
@@ -85,6 +91,7 @@ Curated knowledge bases and historical context.
 | [Open-Markets-Initiative][Open-Markets-Initiative] | General information about The Open Markets Initiative — the catalog you are reading |
 | [omi-low-latency-reference][omi-low-latency-reference] | Knowledge base for low latency programming |
 | [omi-markets-reference][omi-markets-reference] | Knowledge base for market data collection and analysis |
+| [omi-protocol-reference][omi-protocol-reference] | Research on data formats and protocol sessions: patents, papers and projects |
 
 ## Production Sample Data
 
@@ -123,6 +130,7 @@ Exchange protocols generated into esoteric programming languages.
 [Omi.CSharp.Parsers]: https://github.com/Open-Markets-Initiative/Omi.CSharp.Parsers "Source generated high performance C# parsers for common exchange protocols"
 [omi-java-protocols]: https://github.com/Open-Markets-Initiative/omi-java-protocols "Garbage-collector friendly Java binary protocol classes"
 [omi-python-classes]: https://github.com/Open-Markets-Initiative/omi-python-classes "Stable Python deserialization for common exchange protocols"
+[omi-verilog-protocols]: https://github.com/Open-Markets-Initiative/omi-verilog-protocols "Source generated Verilog serial parsers for exchange protocols"
 [omi-kaitai-struct-definitions]: https://github.com/Open-Markets-Initiative/omi-kaitai-struct-definitions "Kaitai Struct definitions for common exchange binary protocols"
 [omi-dfdl-definitions]: https://github.com/Open-Markets-Initiative/omi-dfdl-definitions "Data Format Description Language schemas for common exchange protocols"
 [omi-p4-definitions]: https://github.com/Open-Markets-Initiative/omi-p4-definitions "P4 definitions for common exchange protocols for software and hardware data planes"
@@ -138,6 +146,7 @@ Exchange protocols generated into esoteric programming languages.
 [Open-Markets-Initiative]: https://github.com/Open-Markets-Initiative/Open-Markets-Initiative "General information about The Open Markets Initiative — the catalog you are reading"
 [omi-low-latency-reference]: https://github.com/Open-Markets-Initiative/omi-low-latency-reference "Knowledge base for low latency programming"
 [omi-markets-reference]: https://github.com/Open-Markets-Initiative/omi-markets-reference "Knowledge base for market data collection and analysis"
+[omi-protocol-reference]: https://github.com/Open-Markets-Initiative/omi-protocol-reference "Research on data formats and protocol sessions: patents, papers and projects"
 [omi-data-packets]: https://github.com/Open-Markets-Initiative/omi-data-packets "Example protocol data captures"
 [omi-data-pcaps]: https://github.com/Open-Markets-Initiative/omi-data-pcaps "Exchange pcaps for automated testing"
 [omi-esoteric-languages]: https://github.com/Open-Markets-Initiative/omi-esoteric-languages "Source generated exchanges in esoteric languages like Brainfuck and Emojicode"
