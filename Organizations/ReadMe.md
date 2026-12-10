@@ -108,6 +108,7 @@ Repository of definitions and protocol specifications of the organizations cover
 | [SmallX](SmallX/) | The Small Exchange |  | [smallexchange.com](https://smallexchange.com) |
 | [Sse](Sse/) | Shanghai Stock Exchange | XSHG | [sse.com.cn](https://www.sse.com.cn) |
 | [Szse](Szse/) | Shenzhen Stock Exchange | XSHE | [szse.cn](https://www.szse.cn) |
+| [Tadawul](Tadawul/) | Saudi Exchange | XSAU | [saudiexchange.sa](https://www.saudiexchange.sa) |
 | [Taifex](Taifex/) | Taiwan Futures Exchange | XTAF | [taifex.com.tw](https://www.taifex.com.tw) |
 | [Tase](Tase/) | Tel Aviv Stock Exchange | XTAE | [tase.co.il](https://www.tase.co.il) |
 | [Tfx](Tfx/) | Tokyo Financial Exchange | XTFF | [tfx.co.jp](https://www.tfx.co.jp) |
