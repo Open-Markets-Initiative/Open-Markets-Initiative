@@ -91,7 +91,7 @@ Curated knowledge bases and historical context.
 | [Open-Markets-Initiative][Open-Markets-Initiative] | General information about The Open Markets Initiative — the catalog you are reading |
 | [omi-low-latency-reference][omi-low-latency-reference] | Knowledge base for low latency programming |
 | [omi-markets-reference][omi-markets-reference] | Knowledge base for market data collection and analysis |
-| [omi-protocol-reference][omi-protocol-reference] | Research on data formats and protocol sessions: patents, papers and projects |
+| [omi-protocol-reference][omi-protocol-reference] | Knowledge base for data formats and protocol sessions |
 
 ## Production Sample Data
 
@@ -146,7 +146,7 @@ Exchange protocols generated into esoteric programming languages.
 [Open-Markets-Initiative]: https://github.com/Open-Markets-Initiative/Open-Markets-Initiative "General information about The Open Markets Initiative — the catalog you are reading"
 [omi-low-latency-reference]: https://github.com/Open-Markets-Initiative/omi-low-latency-reference "Knowledge base for low latency programming"
 [omi-markets-reference]: https://github.com/Open-Markets-Initiative/omi-markets-reference "Knowledge base for market data collection and analysis"
-[omi-protocol-reference]: https://github.com/Open-Markets-Initiative/omi-protocol-reference "Research on data formats and protocol sessions: patents, papers and projects"
+[omi-protocol-reference]: https://github.com/Open-Markets-Initiative/omi-protocol-reference "Knowledge base for data formats and protocol sessions"
 [omi-data-packets]: https://github.com/Open-Markets-Initiative/omi-data-packets "Example protocol data captures"
 [omi-data-pcaps]: https://github.com/Open-Markets-Initiative/omi-data-pcaps "Exchange pcaps for automated testing"
 [omi-esoteric-languages]: https://github.com/Open-Markets-Initiative/omi-esoteric-languages "Source generated exchanges in esoteric languages like Brainfuck and Emojicode"
