@@ -13,9 +13,11 @@ Repository of definitions and protocol specifications of the organizations cover
 | [Asx](Asx/) | Australian Securities Exchange | XASX | [asx.com.au](https://www.asx.com.au) |
 | [Athex](Athex/) | Athens Exchange Group | XATH | [athexgroup.gr](https://www.athexgroup.gr) |
 | [B3](B3/) | Brasil, Bolsa, Balcão | BVMF | [b3.com.br](https://www.b3.com.br/en_us) |
+| [Bcpp](Bcpp/) | Prague Stock Exchange | XPRA | [pse.cz](https://www.pse.cz) |
 | [Bet](Bet/) | Budapest Stock Exchange | XBUD | [bse.hu](https://bse.hu) |
 | [Binance](Binance/) | Binance |  | [binance.com](https://www.binance.com/en) |
 | [Bist](Bist/) | Borsa İstanbul A.Ş. | XIST | [borsaistanbul.com](https://www.borsaistanbul.com/en) |
+| [Bitnomial](Bitnomial/) | Bitnomial |  | [bitnomial.com](https://bitnomial.com) |
 | [Bitstamp](Bitstamp/) | Bitstamp | BTSP | [bitstamp.net](https://www.bitstamp.net) |
 | [Bitvavo](Bitvavo/) | Bitvavo | VAVO | [bitvavo.com](https://bitvavo.com) |
 | [Biva](Biva/) | Bolsa Institucional de Valores | BIVA | [biva.mx](https://www.biva.mx) |
@@ -83,7 +85,7 @@ Repository of definitions and protocol specifications of the organizations cover
 | [Neeq](Neeq/) | National Equities Exchange and Quotations | NEEQ | [neeq.com.cn](https://www.neeq.com.cn) |
 | [Nextrade](Nextrade/) | Nextrade | NXTE | [nextrade.co.kr](https://nextrade.co.kr) |
 | [Ngm](Ngm/) | Nordic Growth Market | XNGM | [ngm.se](https://www.ngm.se) |
-| [Nse](Nse/) | National Stock Exchange of India Ltd | XNSE | [nseindia.com](https://www.nseindia.com) |
+| [NseIndia](NseIndia/) | National Stock Exchange of India Ltd | XNSE | [nseindia.com](https://www.nseindia.com) |
 | [NseKenya](NseKenya/) | Nairobi Securities Exchange | XNAI | [nse.co.ke](https://www.nse.co.ke) |
 | [NsxAustralia](NsxAustralia/) | Nation Stock Exchange of Australia | XNEC | [nsx.com.au](https://www.nsx.com.au) |
 | [NsxNamibia](NsxNamibia/) | Namibian Stock Exchange | XNAM | [nsx.com.na](https://nsx.com.na) |

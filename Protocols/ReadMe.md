@@ -8,10 +8,11 @@ Protocol definitions for binary market data, order entry, encoding, transport, s
 | [AsciiDrop](AsciiDrop.md) | DropCopy | Nasdaq | Nasdaq native DROP line format (fixed length, comma delimited ascii) |
 | [Atr](Atr.md) | DropCopy | Tmx | Automated Trade Reporting |
 | [Ctd](Ctd.md) | DropCopy | Miax | Miax Clearing Trade Drop |
-| [NnfDc](NnfDc.md) | DropCopy | Nse | Non-Neat Front End Drop Copy |
+| [NnfDc](NnfDc.md) | DropCopy | NseIndia | Non-Neat Front End Drop Copy |
 | [Binary](Binary.md) | Encoding | Cboe | Binary |
 | [BjseBinary](BjseBinary.md) | Encoding | Bjse | Bjse Binary Market Data Feed |
 | [Boe3](Boe3.md) | Encoding | Cboe | Binary Order Entry 3 |
+| [Btp](Btp.md) | Encoding | Bitnomial | Bitnomial Transfer Protocol |
 | [Csm](Csm.md) | Encoding | Cboe | Csm |
 | [Fast](Fast.md) | Encoding | Fix | FIX Adapted for STreaming |
 | [Fbe](Fbe.md) | Encoding | Eurex | Flat Binary Encoding |
@@ -70,7 +71,7 @@ Protocol definitions for binary market data, order entry, encoding, transport, s
 | [Mits](Mits.md) | MarketData | NseKenya | MITS Exchange System |
 | [Mmd](Mmd.md) | MarketData | Cnsx | Multicast Market Data Feed |
 | [Nfn](Nfn.md) | MarketData | Nasdaq | NFN Data Service ascii message blocks |
-| [NnfBcast](NnfBcast.md) | MarketData | Nse | Non-Neat Front End Broadcast |
+| [NnfBcast](NnfBcast.md) | MarketData | NseIndia | Non-Neat Front End Broadcast |
 | [NxtAscii](NxtAscii.md) | MarketData | Nextrade | Nextrade Ascii fixed-width Udp multicast market data |
 | [NxtBinary](NxtBinary.md) | MarketData | Nextrade | Nextrade native fixed-width Udp multicast market data |
 | [Omd](Omd.md) | MarketData | Hkex | Orion Market Data |
@@ -81,7 +82,7 @@ Protocol definitions for binary market data, order entry, encoding, transport, s
 | [SesM](SesM.md) | MarketData | Miax | Session Management |
 | [Simba](Simba.md) | MarketData | Moex | SIMBA |
 | [Spin](Spin.md) | MarketData | Cboe | Cboe Pitch Spin Server |
-| [Tbt](Tbt.md) | MarketData | Nse | Tick By Tick |
+| [Tbt](Tbt.md) | MarketData | NseIndia | Tick By Tick |
 | [TcpOut](TcpOut.md) | MarketData | CixAts | TcpOut |
 | [Tip](Tip.md) | MarketData | Nasdaq | Transaction Information Protocol |
 | [Utp](Utp.md) | MarketData | Nasdaq | Unlisted Trading Privileges binary feed encoding |
@@ -94,9 +95,9 @@ Protocol definitions for binary market data, order entry, encoding, transport, s
 | [Fei](Fei.md) | OrderEntry | Miax | Futures Express Interface |
 | [Mei](Mei.md) | OrderEntry | Miax | Miax Express Interface |
 | [Meo](Meo.md) | OrderEntry | Miax | Miax Express Orders |
-| [Nnf](Nnf.md) | OrderEntry | Nse | Non-Neat Front End |
-| [NnfDirect](NnfDirect.md) | OrderEntry | Nse | Non-Neat Front End Direct Interface |
-| [NnfTrimmed](NnfTrimmed.md) | OrderEntry | Nse | Non-Neat Front End Trimmed |
+| [Nnf](Nnf.md) | OrderEntry | NseIndia | Non-Neat Front End |
+| [NnfDirect](NnfDirect.md) | OrderEntry | NseIndia | Non-Neat Front End Direct Interface |
+| [NnfTrimmed](NnfTrimmed.md) | OrderEntry | NseIndia | Non-Neat Front End Trimmed |
 | [Ntgi](Ntgi.md) | OrderEntry | Lseg | Native Trading Gateway Interface |
 | [Ouch](Ouch.md) | OrderEntry | Nasdaq | Order Update for Communication and Handling |
 | [PillarStream](PillarStream.md) | OrderEntry | Nyse | NYSE Pillar Binary Order Entry |
