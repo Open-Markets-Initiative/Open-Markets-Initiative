@@ -1,6 +1,6 @@
-## Spectra Order Entry: TWIME Spectra Order Entry
+## Spectra Order Entry: Spectra Order Entry
 
-Binary order entry of the Moex derivatives market through the TwimeGate gateway: new orders, iceberg orders, cancels, replaces and mass cancels, a request to the National Clearing Center for a Brokerage Firm's collateral sufficiency, and the responses, execution reports, empty book notices and trading system events the gateway returns. The gateway does not transmit market data.
+Order entry of the Moex derivatives market, in binary Twime through the TwimeGate gateway or in Fix 4.4 through FIX Gate: new orders, iceberg orders, cancels, replaces and mass cancels, a request to the National Clearing Center for a Brokerage Firm's collateral sufficiency, and the responses, execution reports, empty book notices and trading system events returned. Neither transmits market data.
 
 ### Overview
 
@@ -12,7 +12,7 @@ Between 01:00 and 05:00 Moscow time clients are disconnected, the previous sessi
 
 ### Transport
 
-Tcp connection to TwimeGate, bound to a session by Establish within ten seconds of connecting, at most one Establish per second from an address. Both sides send Sequence as a heartbeat at the KeepaliveInterval each states; a client silent for that interval is disconnected. A separate recovery service on its own address and port replays a session's messages on request.
+Tcp connection to TwimeGate, bound to a session by Establish within ten seconds of connecting, at most one Establish per second from an address. Both sides send Sequence as a heartbeat at the KeepaliveInterval each states; a client silent for that interval is disconnected. A separate recovery service on its own address and port replays a session's messages on request. A Fix session opens with Logon, and a client reconnecting to FIX Gate resends Logon no earlier than 30 seconds after the previous session ended.
 
 ### Key Characteristics
 

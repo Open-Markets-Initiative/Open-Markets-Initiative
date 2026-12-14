@@ -3,8 +3,8 @@
 
 | Division | Protocols |
 | --- | --- |
-| [Asts](Asts/) | 6 |
-| [Spectra](Spectra/) | 9 |
+| [Asts](Asts/) | 8 |
+| [Spectra](Spectra/) | 10 |
 
 ## Specifications
 
