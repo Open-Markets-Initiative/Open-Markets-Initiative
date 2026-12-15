@@ -1,3 +1,5 @@
+[![Databento](https://github.com/Open-Markets-Initiative/Open-Markets-Initiative/raw/main/Organizations/Databento/Images/Logo.png)](https://databento.com)
+
 ## Databento
 
 Databento, Inc. distributes market data from over 50 trading venues, normalizing each venue's feed into its own Databento Binary Encoding (DBN) for historical and live delivery.
