@@ -13,6 +13,7 @@ Aquis Exchange is a pan-European multilateral trading facility (MTF) for cash eq
 | [OrderEntry](OrderEntry.md) | OrderEntry | Aquis Exchange Aquis FIX 4.2 Technical Specification v5.0 |
 | [RealTime](RealTime.md) | MarketData | Aquis Exchange real time market data |
 | [Replay](Replay.md) | MarketData | Aquis Exchange market data replay |
+| [SecurityList](SecurityList.md) | ReferenceData | Security List |
 | [Snapshot](Snapshot.md) | MarketData | Aquis Exchange snapshot market data |
 | [TradingProtocol](TradingProtocol.md) | OrderEntry | Aquis Exchange order entry |
 

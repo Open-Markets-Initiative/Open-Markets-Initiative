@@ -1,6 +1,11 @@
 ## NseIndia Protocols
 
 
+| Division | Protocols |
+| --- | --- |
+| [NseFo](NseFo/) | 8 |
+| [NseIx](NseIx/) | 5 |
+
 ### Organization Wide
 
 

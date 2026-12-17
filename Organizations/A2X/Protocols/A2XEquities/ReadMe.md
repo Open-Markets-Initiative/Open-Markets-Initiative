@@ -9,6 +9,7 @@ A2X Markets is a licensed South African stock exchange providing a secondary lis
 
 | Protocol | Type | Note |
 | --- | --- | --- |
+| [CrossTrade](CrossTrade.md) | TradeCapture | A2X Markets Fix 4.2 Central Order Book Cross Trade (XT) |
 | [InwardListedPrices](InwardListedPrices.md) | ReferenceData | A2X Markets inward listed prices reference data file |
 | [OrderEntry](OrderEntry.md) | OrderEntry | A2X Markets Fix 4.2 Order Entry and Trade Reporting |
 | [Rtmdf](Rtmdf.md) | MarketData | A2X Markets real time market data |

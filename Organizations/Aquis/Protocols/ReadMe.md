@@ -3,8 +3,8 @@
 
 | Division | Protocols |
 | --- | --- |
-| [AquisEquities](AquisEquities/) | 6 |
-| [AquisStockExchange](AquisStockExchange/) | 8 |
+| [AquisEquities](AquisEquities/) | 7 |
+| [AquisStockExchange](AquisStockExchange/) | 10 |
 
 ## Specifications
 

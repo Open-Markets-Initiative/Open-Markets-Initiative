@@ -14,8 +14,10 @@ Aquis Stock Exchange (AQSE), the UK equity and debt market operated by Aquis, wi
 | [RealTime](RealTime.md) | MarketData | Aquis Stock Exchange real time market data |
 | [Replay](Replay.md) | MarketData | Aquis Stock Exchange market data replay |
 | [Security](Security.md) | ReferenceData | Aquis Stock Exchange security reference data file |
+| [SecurityComma](SecurityComma.md) | ReferenceData | Aquis Stock Exchange security reference data file |
 | [Snapshot](Snapshot.md) | MarketData | Aquis Stock Exchange snapshot market data |
 | [Tick](Tick.md) | ReferenceData | Aquis Stock Exchange tick reference data file |
+| [TickComma](TickComma.md) | ReferenceData | Aquis Stock Exchange tick reference data file |
 | [Trading](Trading.md) | OrderEntry | Aquis Stock Exchange FIX 4.4 Trading Specification v2.1 |
 
 ## Specifications

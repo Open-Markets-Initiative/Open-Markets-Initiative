@@ -3,7 +3,7 @@
 
 | Division | Protocols |
 | --- | --- |
-| [A2XEquities](A2XEquities/) | 12 |
+| [A2XEquities](A2XEquities/) | 13 |
 
 ## Specifications
 
