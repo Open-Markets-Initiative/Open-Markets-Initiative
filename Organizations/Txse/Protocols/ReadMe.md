@@ -3,7 +3,7 @@
 
 | Division | Protocols |
 | --- | --- |
-| [TxseEquities](TxseEquities/) | 4 |
+| [TxseEquities](TxseEquities/) | 5 |
 
 ## Specifications
 
