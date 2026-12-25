@@ -4,7 +4,7 @@
 
 The catalog of the Open Markets Initiative: every organization and every protocol it documents, one page each, with the venue's own published specifications where their licence allows it. This is the index the other repositories are generated alongside, not generated code.
 
-For every organization and protocol published here: [ReadMe](ReadMe.md "The Open Markets Initiative ReadMe")
+For every organization and protocol published here: [ReadMe](README.md "The Open Markets Initiative ReadMe")
 
 ## Helping Users
 

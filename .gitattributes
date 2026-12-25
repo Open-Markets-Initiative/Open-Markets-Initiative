@@ -1,0 +1,15 @@
+# Default: detect text files and keep them LF in the repository and the working tree,
+# whatever core.autocrlf says on the machine
+* text=auto eol=lf
+
+# Documentation and specifications - LF
+*.md text eol=lf
+*.xml text eol=lf
+*.json text eol=lf
+
+# Documents and images - never touched
+*.pdf binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.zip binary
