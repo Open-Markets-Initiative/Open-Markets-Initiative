@@ -3,7 +3,7 @@
 
 | Division | Protocols |
 | --- | --- |
-| [Databento](MarketData/) | 1 |
+| [Databento](MarketData/) | 2 |
 
 ## Specifications
 

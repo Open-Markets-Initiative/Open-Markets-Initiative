@@ -66,6 +66,7 @@ Protocol definitions for binary market data, order entry, encoding, transport, s
 | [Is120](Is120.md) | MarketData | Sse | Sse Market Data Gateway BINARY interface |
 | [Itch](Itch.md) | MarketData | Nasdaq | Integrated Trading Channel Handlers |
 | [Link](Link.md) | MarketData | OtcMarkets | OTC Markets shared binary market data encoding across all OTC Link and MOON ATS multicast feeds |
+| [Lsg](Lsg.md) | MarketData | Databento | Databento Live API (Raw) control messages: key=value fields, a line each |
 | [Mach](Mach.md) | MarketData | Miax | MIAX MACH Protocol |
 | [Mitch](Mitch.md) | MarketData | Lseg | Millennium Itch |
 | [Mits](Mits.md) | MarketData | NseKenya | MITS Exchange System |

@@ -3,7 +3,7 @@
 
 | Division | Protocols |
 | --- | --- |
-| [BorsaIstanbul](BorsaIstanbul/) | 3 |
+| [BorsaIstanbul](BorsaIstanbul/) | 5 |
 
 ## Specifications
 

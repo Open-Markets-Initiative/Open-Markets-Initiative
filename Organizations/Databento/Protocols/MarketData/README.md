@@ -9,6 +9,7 @@ Databento market data — historical and live data from over 50 trading venues, 
 
 | Protocol | Type | Note |
 | --- | --- | --- |
+| [Live](Live.md) | MarketData | Databento Live Subscription Gateway control messages |
 | [Normalized](Normalized.md) | MarketData | Databento Normalized Dbn Market Data |
 
 ## Specifications
